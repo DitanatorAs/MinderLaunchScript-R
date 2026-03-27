@@ -1,1 +1,1 @@
- 
+It's just my [old script](https://github.com/DitanatorAs/MinderLaunchScript) rewritten in ruby.
